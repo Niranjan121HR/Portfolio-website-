@@ -10,4 +10,5 @@ portfolio-website/
 │   ├── /css
 │   └── /js
 │
-└──
+└── 
+clone: git clone https://github.com/yourusername/portfolio-website.git
